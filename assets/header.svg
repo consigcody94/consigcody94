@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="Cody Churchwell — Systems Thinker, Pattern Hunter, in the lineage of Jack Parsons">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="Cody Churchwell — Systems Architect, High-Performance Computing &amp; GPU Researcher">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%"  stop-color="#0c1320"/>
@@ -132,22 +132,22 @@
     <path d="M92 150 Q160 196 228 150" fill="none" stroke="#d4a017" stroke-width="1" opacity="0.28"/>
 
     <!-- ============ RIGHT: type block ============ -->
-    <text x="300" y="92" fill="#4ade80" opacity="0.85" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" letter-spacing="5">SENTINEL OWL <tspan fill="#5b6573">//</tspan> PHOSPHOR OS <tspan fill="#5b6573">//</tspan> <tspan fill="#d4a017">93</tspan></text>
+    <text x="300" y="92" fill="#4ade80" opacity="0.85" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" letter-spacing="5">SENTINEL OWL <tspan fill="#5b6573">//</tspan> PHOSPHOR OS <tspan fill="#5b6573">//</tspan> <tspan fill="#d4a017">HPC &amp; AI</tspan></text>
 
     <text x="298" y="150" fill="#d4a017" font-family="ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="45" font-weight="700" letter-spacing="3" filter="url(#glowSoft)">CODY CHURCHWELL
       <animate attributeName="opacity" values="0.92;1;0.92" dur="4s" repeatCount="indefinite"/>
     </text>
 
-    <text x="300" y="180" fill="#9fb0c4" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13.5" letter-spacing="3">rocketry <tspan fill="#d4a017">&amp;</tspan> ritual  <tspan fill="#d4a017">/</tspan>  two experimental sciences</text>
+    <text x="300" y="180" fill="#9fb0c4" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13.5" letter-spacing="3">GPU SYSTEMS <tspan fill="#d4a017">&amp;</tspan> HPC  <tspan fill="#d4a017">/</tspan>  DISTRIBUTED PLATFORMS</text>
 
     <text x="300" y="216" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13.5" letter-spacing="0.5">
-      <tspan fill="#4ade80">&#8250; </tspan><tspan fill="#c0c8d4">do what thou wilt &#8212; the rest is engineering</tspan>
+      <tspan fill="#4ade80">&#8250; </tspan><tspan fill="#c0c8d4">high-performance kernels &#8212; verified reproduction</tspan>
     </text>
-    <rect x="679" y="205" width="9" height="14" fill="#4ade80">
+    <rect x="714" y="205" width="9" height="14" fill="#4ade80">
       <animate attributeName="opacity" values="1;1;0;0" dur="1.05s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- ============ RIGHT: alchemical astrolabe (science + occult) ============ -->
+    <!-- ============ RIGHT: precision instrument reticle ============ -->
     <g transform="translate(858,126)">
       <!-- tick ring via dashed circle -->
       <circle r="52" fill="none" stroke="#d4a017" stroke-width="6" opacity="0.22" stroke-dasharray="1.4 12.2"/>
@@ -155,18 +155,19 @@
       <circle r="40" fill="none" stroke="#d4a017" stroke-width="0.8" opacity="0.22"/>
       <!-- fixed index -->
       <path d="M0,-58 l-4,-7 l8,0 Z" fill="#4ade80" opacity="0.85"/>
-      <!-- rotating interlaced hexagram + node-stars -->
+      <!-- rotating precision reticle + crosshairs -->
       <g filter="url(#glow)">
-        <path d="M0,-38 L32.9,19 L-32.9,19 Z M0,38 L-32.9,-19 L32.9,-19 Z" fill="none" stroke="#d4a017" stroke-width="1.4" opacity="0.9"/>
+        <circle r="30" fill="none" stroke="#d4a017" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.85"/>
+        <line x1="-38" y1="0" x2="38" y2="0" stroke="#d4a017" stroke-width="1" opacity="0.8"/>
+        <line x1="0" y1="-38" x2="0" y2="38" stroke="#d4a017" stroke-width="1" opacity="0.8"/>
         <g fill="#f3cf63">
-          <circle cx="0" cy="-38" r="1.7"/><circle cx="32.9" cy="19" r="1.7"/><circle cx="-32.9" cy="19" r="1.7"/>
-          <circle cx="0" cy="38" r="1.7"/><circle cx="-32.9" cy="-19" r="1.7"/><circle cx="32.9" cy="-19" r="1.7"/>
+          <circle cx="0" cy="-30" r="1.8"/><circle cx="30" cy="0" r="1.8"/><circle cx="0" cy="30" r="1.8"/><circle cx="-30" cy="0" r="1.8"/>
         </g>
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="44s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="20s" repeatCount="indefinite"/>
       </g>
-      <!-- central star -->
+      <!-- central target node -->
       <use href="#star4" transform="scale(1.15)" fill="#f3cf63" filter="url(#glow)"/>
-      <text x="0" y="76" text-anchor="middle" fill="#4ade80" opacity="0.6" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="3">SOLVE&#183;COAGULA</text>
+      <text x="0" y="76" text-anchor="middle" fill="#4ade80" opacity="0.75" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="3">PRECISION&#183;OPS</text>
     </g>
 
     <!-- baseline trajectory + ascending rocket -->
