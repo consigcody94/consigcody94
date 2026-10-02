@@ -1,14 +1,7 @@
-<div align="center">
+# Cody Churchwell
 
-<img src="assets/header.svg" width="100%" alt="Cody Churchwell — Systems Architect, High-Performance Computing & GPU Researcher"/>
-
-<br/>
-
-Systems Architect & High-Performance Computing (HPC) Researcher specializing in GPU kernel acceleration<br/>
-for operational weather and physics models, distributed AI agent architectures, and autonomous infrastructure.<br/>
-Founder & CTO at **[Sentinel Owl Technologies](https://sentinelowl.org)** · Architect of **[Phosphor OS](https://phosphor-os.org)**.
-
-<br/>
+**Systems Architect & High-Performance Computing (HPC) Researcher**  
+Founder & CTO at [Sentinel Owl Technologies](https://sentinelowl.org) · Architect of [Phosphor OS](https://phosphor-os.org)
 
 [![Website](https://img.shields.io/badge/sentinelowl.org-0a0e14?style=flat-square&logo=firefox&logoColor=d4a017)](https://sentinelowl.org)&nbsp;&nbsp;
 [![Phosphor OS](https://img.shields.io/badge/phosphor--os.org-0a0e14?style=flat-square&logoColor=4ade80&color=0a0e14)](https://phosphor-os.org)&nbsp;&nbsp;
@@ -16,20 +9,18 @@ Founder & CTO at **[Sentinel Owl Technologies](https://sentinelowl.org)** · Arc
 [![Email](https://img.shields.io/badge/cto@sentinelowl.org-0a0e14?style=flat-square&logo=gmail&logoColor=d4a017)](mailto:cto@sentinelowl.org)&nbsp;&nbsp;
 <img src="https://komarev.com/ghpvc/?username=consigcody94&style=flat-square&color=d4a017&labelColor=0a0e14" alt="profile views"/>
 
-<br/><br/>
+---
+
+Systems architect and computational researcher specializing in GPU kernel acceleration for operational weather and numerical physics models, distributed multi-agent architectures, and autonomous infrastructure.
 
 <samp>[ 00 · BENCHMARKS ](#00-benchmarks) &nbsp;·&nbsp; [ 01 · GPU / HPC ](#01-high-performance-computing) &nbsp;·&nbsp; [ 02 · CHALLENGES ](#02-engineering-challenges) &nbsp;·&nbsp; [ 03 · PHOSPHOR OS ](#03-phosphor-os) &nbsp;·&nbsp; [ 04 · AI & AGENTS ](#04-ai--agent-infrastructure) &nbsp;·&nbsp; [ 05 · RESEARCH ](#05-computational-research) &nbsp;·&nbsp; [ 06 · STACK ](#06-production-stack)</samp>
 
-</div>
-
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 > [!NOTE]
-> **Active Focus** — GPU-accelerating operational NOAA Earth-system kernels on NVIDIA Blackwell (`sm_120`), engineering distributed multi-agent consensus protocols, and operating enterprise compliance and cybersecurity platforms under the Sentinel Owl umbrella.
+> **Active Focus** — GPU-accelerating operational NOAA Earth-system kernels on NVIDIA Blackwell (`sm_120`), engineering decentralized multi-agent consensus protocols, and operating enterprise compliance and cybersecurity platforms under the Sentinel Owl umbrella.
 
-<br/>
+---
 
 ## 00 Benchmarks
 
@@ -45,9 +36,7 @@ Founder & CTO at **[Sentinel Owl Technologies](https://sentinelowl.org)** · Arc
     8  ──  Production enterprise software platforms unified under Phosphor OS
 ```
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 01 High-Performance Computing
 
@@ -60,7 +49,7 @@ Founder & CTO at **[Sentinel Owl Technologies](https://sentinelowl.org)** · Arc
 ### [`ww3-dia-gpu`](https://github.com/consigcody94/ww3-dia-gpu)
 ![CUDA](https://img.shields.io/badge/CUDA-0a0e14?style=flat-square&logo=nvidia&logoColor=4ade80) ![speedup](https://img.shields.io/badge/speedup-16.8×-0a0e14?style=flat-square&labelColor=0a0e14&color=4ade80)
 
-First GPU parallelization of the WAVEWATCH III **Discrete Interaction Approximation (DIA)** — the nonlinear wave-wave term at the computational core of operational wave forecasting.
+First GPU parallelization of the WAVEWATCH III **Discrete Interaction Approximation (DIA)** — the nonlinear wave-wave interaction term at the computational core of operational wave forecasting.
 
 </td>
 <td width="50%" valign="top">
@@ -94,9 +83,7 @@ First GPU parallelization of the WAVEWATCH III **Discrete Interaction Approximat
 
 <sub>**Ecosystem Work** &nbsp;›&nbsp; [**noaa-gpu-bench**](https://github.com/consigcody94/noaa-gpu-bench) reproducible, citable GPU benchmark database &nbsp;·&nbsp; [**noaa-oss-validation**](https://github.com/consigcody94/noaa-oss-validation) 40 verified findings, 31 issues, and 12 fix pull requests &nbsp;·&nbsp; [**metar-intelligence-platform**](https://github.com/consigcody94/metar-intelligence-platform) real-time METAR ingestion and parsing platform for weather-station telemetry networks</sub>
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 02 Engineering Challenges
 
@@ -141,9 +128,7 @@ Three calibrated energy models evaluating power grid equilibrium, renewable gene
 </tr>
 </table>
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 03 Phosphor OS
 
@@ -169,9 +154,7 @@ Each platform operates as an independent production application with dedicated C
 </tr>
 </table>
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 04 AI & Agent Infrastructure
 
@@ -186,9 +169,7 @@ Each platform operates as an independent production application with dedicated C
 | **[`claude-self-study`](https://github.com/consigcody94/claude-self-study)** | Technical deep-dive into transformer mechanics, attention layers, and emergent model capabilities across 34 structured investigations. | Technical Analysis |
 | **[`battleship-arena`](https://github.com/consigcody94/battleship-arena)** | Real-time 3D simulation pitting autonomous AI models against each other in strategic, probabilistic naval combat. | WebGL / Agent Arena |
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 05 Computational Research
 
@@ -235,9 +216,7 @@ GPU-accelerated cryptanalytic framework testing 41 reference texts (1.5M+ words)
 
 <sub>**Also** &nbsp;›&nbsp; [**quaternion-algebra**](https://github.com/consigcody94/quaternion-algebra) compositional algebraic structures and spatial computing &nbsp;·&nbsp; [**glv-kangaroo-paper**](https://github.com/consigcody94/glv-kangaroo-paper) cycle-free walks on Gallant-Lambert-Vanstone (GLV) equivalence classes</sub>
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 06 Production Stack
 
@@ -249,9 +228,7 @@ GPU-accelerated cryptanalytic framework testing 41 reference texts (1.5M+ words)
 
 </div>
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 07 Telemetry
 
@@ -267,15 +244,13 @@ GPU-accelerated cryptanalytic framework testing 41 reference texts (1.5M+ words)
 
 </div>
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 <div align="center">
 
 <br/>
 
-**Sentinel Owl Technologies** · **Phosphor OS**
+**Sentinel Owl Technologies** · **Phosphor OS**  
 <sub>Precision Systems Architecture · High-Performance Computing · Verifiable Empirical Results</sub>
 
 <br/>
