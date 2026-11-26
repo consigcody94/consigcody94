@@ -1,264 +1,87 @@
 # Cody Churchwell
 
-**Systems Architect & High-Performance Computing (HPC) Researcher**  
-Founder & CTO at [Sentinel Owl Technologies](https://sentinelowl.org) · Architect of [Phosphor OS](https://phosphor-os.org)
+**System Administrator at Federal Working Group, supporting NOAA's ASOS Operations and Monitoring Center**
+ServiceNow · Infrastructure monitoring · Cloud and AI · iOS development · Remote, Rockville, MD
 
-[![Website](https://img.shields.io/badge/sentinelowl.org-0a0e14?style=flat-square&logo=firefox&logoColor=d4a017)](https://sentinelowl.org)&nbsp;&nbsp;
-[![Phosphor OS](https://img.shields.io/badge/phosphor--os.org-0a0e14?style=flat-square&logoColor=4ade80&color=0a0e14)](https://phosphor-os.org)&nbsp;&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0e14?style=flat-square&logo=linkedin&logoColor=d4a017)](https://www.linkedin.com/in/cody-churchwell-69570522a)&nbsp;&nbsp;
-[![Email](https://img.shields.io/badge/cto@sentinelowl.org-0a0e14?style=flat-square&logo=gmail&logoColor=d4a017)](mailto:cto@sentinelowl.org)&nbsp;&nbsp;
-<img src="https://komarev.com/ghpvc/?username=consigcody94&style=flat-square&color=d4a017&labelColor=0a0e14" alt="profile views"/>
-
----
-
-Systems architect and computational researcher specializing in GPU kernel acceleration for operational weather and numerical physics models, distributed multi-agent architectures, and autonomous infrastructure.
-
-<samp>[ 00 · BENCHMARKS ](#00-benchmarks) &nbsp;·&nbsp; [ 01 · GPU / HPC ](#01-high-performance-computing) &nbsp;·&nbsp; [ 02 · CHALLENGES ](#02-engineering-challenges) &nbsp;·&nbsp; [ 03 · PHOSPHOR OS ](#03-phosphor-os) &nbsp;·&nbsp; [ 04 · AI & AGENTS ](#04-ai--agent-infrastructure) &nbsp;·&nbsp; [ 05 · RESEARCH ](#05-computational-research) &nbsp;·&nbsp; [ 06 · STACK ](#06-production-stack)</samp>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-cody--churchwell-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cody-churchwell-69570522a)
+[![App Store](https://img.shields.io/badge/App_Store-19_apps-111111?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/developer/cody-churchwell/id1896740316)
+[![Onmind Studios](https://img.shields.io/badge/onmindstudios.com-111111?style=flat-square&logo=safari&logoColor=white)](https://onmindstudios.com)
+[![Website](https://img.shields.io/badge/cody.sentinelowl.tech-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://cody.sentinelowl.tech)
 
 ---
 
-> [!NOTE]
-> **Active Focus** — GPU-accelerating operational NOAA Earth-system kernels on NVIDIA Blackwell (`sm_120`), engineering decentralized multi-agent consensus protocols, and operating enterprise compliance and cybersecurity platforms under the Sentinel Owl umbrella.
+## About
+
+I keep a nationwide weather observation network running. At NOAA's ASOS Operations and Monitoring Center I handle ServiceNow incident management for about 1,000 Automated Surface Observing System stations, built the NWS Status Command Center for real-time monitoring of ASOS, NEXRAD radar and connected systems, and led the migration from ScienceLogic EM7 to ServiceNow.
+
+Outside the day job I build software: GPU kernels for open-source weather models, multi-agent AI tooling, and iPhone apps. In 2026 I shipped 19 apps and games to the App Store as a solo developer.
+
+- 9+ years in IT, from field service and structured cabling to federal IT modernization
+- Active Public Trust clearance
+- B.S. Information Technology (SNHU), Master's (UMGC, 2026)
 
 ---
 
-## 00 Benchmarks
+## Day job highlights
 
-> *Empirically validated performance metrics with reproduction evidence and open-source benchmarks.*
-
-```
-16.8×  ──  WAVEWATCH III GPU speedup — first GPU parallelization of WW3 DIA
-  33×  ──  Compression of RRTMGP gas optics via Tucker tensor decomposition
-3.10×  ──  Verified speedup on rte-rrtmgp parallel prefix scan (CRTM 6/6 pass)
-109 GB/s ── GSI ensemble memory throughput achieved in operational pipelines
-   16  ──  Verified GPU kernels authored across 10+ NOAA open-source repos
-7958+  ──  Combinatorial text structures resolved in 841-character palindrome matrix
-    8  ──  Production enterprise software platforms unified under Phosphor OS
-```
+| Area | Work |
+|:--|:--|
+| Monitoring | NWS Status Command Center: one view of every ASOS station, NEXRAD radar and connected system |
+| ITSM | EM7 to ServiceNow migration: controller training guide, Performance Analytics dashboards, deployment docs |
+| Reporting | Modernizing ASOS Monthly Performance Reports and moving them to cloud infrastructure |
+| Data | Liaison to NCEI on modernizing the ASOS data feed; built asos-tools, an ASOS data web app on Hugging Face |
 
 ---
 
-## 01 High-Performance Computing
+## Open-source GPU research on NOAA models
 
-> *Accelerating core operational atmospheric, oceanographic, and numerical weather prediction pipelines on modern GPU hardware.*
+Independent personal research on NOAA's public open-source code, with reproduction steps and honest negative results in each repo.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [`ww3-dia-gpu`](https://github.com/consigcody94/ww3-dia-gpu)
-![CUDA](https://img.shields.io/badge/CUDA-0a0e14?style=flat-square&logo=nvidia&logoColor=4ade80) ![speedup](https://img.shields.io/badge/speedup-16.8×-0a0e14?style=flat-square&labelColor=0a0e14&color=4ade80)
-
-First GPU parallelization of the WAVEWATCH III **Discrete Interaction Approximation (DIA)** — the nonlinear wave-wave interaction term at the computational core of operational wave forecasting.
-
-</td>
-<td width="50%" valign="top">
-
-### [`parallel-prefix-rt`](https://github.com/consigcody94/parallel-prefix-rt)
-![CUDA](https://img.shields.io/badge/CUDA-0a0e14?style=flat-square&logo=nvidia&logoColor=4ade80) ![verified](https://img.shields.io/badge/verified-3.10×-0a0e14?style=flat-square&labelColor=0a0e14&color=4ade80)
-
-**3.10× verified speedup** on `rte-rrtmgp`, 6/6 pass rate on CRTM radiative transfer benchmarks, and **109 GB/s** memory throughput on GSI ensemble pipelines.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [`tensor-compressed-kdist`](https://github.com/consigcody94/tensor-compressed-kdist)
-![Python](https://img.shields.io/badge/Python-0a0e14?style=flat-square&logo=python&logoColor=d4a017) ![compression](https://img.shields.io/badge/compression-33×-0a0e14?style=flat-square&labelColor=0a0e14&color=4ade80)
-
-**33× data compression** of RRTMGP gas optics lookup tables via Tucker tensor decomposition — establishing high-fidelity memory-efficient atmospheric radiation transport.
-
-</td>
-<td width="50%" valign="top">
-
-### [`noaa-gpu-kernels`](https://github.com/consigcody94/noaa-gpu-kernels)
-![CUDA](https://img.shields.io/badge/CUDA-0a0e14?style=flat-square&logo=nvidia&logoColor=4ade80) ![kernels](https://img.shields.io/badge/verified-16_kernels-0a0e14?style=flat-square&labelColor=0a0e14&color=4ade80)
-
-**16 verified CUDA kernels** authored across 10+ NOAA repositories, complete with reproduction suites and hardware benchmarking on RTX 5070 (`sm_120`).
-
-</td>
-</tr>
-</table>
-
-<sub>**Ecosystem Work** &nbsp;›&nbsp; [**noaa-gpu-bench**](https://github.com/consigcody94/noaa-gpu-bench) reproducible, citable GPU benchmark database &nbsp;·&nbsp; [**noaa-oss-validation**](https://github.com/consigcody94/noaa-oss-validation) 40 verified findings, 31 issues, and 12 fix pull requests &nbsp;·&nbsp; [**metar-intelligence-platform**](https://github.com/consigcody94/metar-intelligence-platform) real-time METAR ingestion and parsing platform for weather-station telemetry networks</sub>
+| Project | Result |
+|:--|:--|
+| [`ww3-dia-gpu`](https://github.com/consigcody94/ww3-dia-gpu) | Up to 16.8x speedup of the WAVEWATCH III Discrete Interaction Approximation, bit-identical output |
+| [`parallel-prefix-rt`](https://github.com/consigcody94/parallel-prefix-rt) | 3.10x on the rte-rrtmgp full flux solver, 15/15 stress tests passing |
+| [`tensor-compressed-kdist`](https://github.com/consigcody94/tensor-compressed-kdist) | 33x compression of RRTMGP gas optics tables with Tucker decomposition, 0.079% error |
+| [`noaa-gpu-kernels`](https://github.com/consigcody94/noaa-gpu-kernels) | 16 CUDA kernels across 10+ NOAA repositories, validated against CPU reference code |
+| [`noaa-gpu-bench`](https://github.com/consigcody94/noaa-gpu-bench) | Reproducible benchmark database for those kernels |
+| [`noaa-oss-validation`](https://github.com/consigcody94/noaa-oss-validation) | 40 verified findings, 31 issues and 12 fix PRs filed upstream |
+| [`L.I.L.I.T.H.`](https://github.com/consigcody94/L.I.L.I.T.H.) | Open-source 90-day forecasting model trained on NOAA GHCN station data, runs on consumer GPUs |
 
 ---
 
-## 02 Engineering Challenges
+## AI and automation
 
-> *Applied physics, aerospace dynamics, and mission-critical simulation systems.*
+| Project | What it does |
+|:--|:--|
+| [`sanhedrin`](https://github.com/consigcody94/sanhedrin) | Multi-agent coordination over the A2A protocol, routing work between Claude, Codex, Gemini and local models |
+| [`wordpress-mcp-modern`](https://github.com/consigcody94/wordpress-mcp-modern) | Model Context Protocol server for WordPress with JWT and Application Password auth |
+| [`mcp-toolkit`](https://github.com/consigcody94/mcp-toolkit) | Collection of MCP servers for AI agents |
+| [`backupforge`](https://github.com/consigcody94/backupforge) | Backup and disaster recovery CLI written in Rust |
+| Phosphor OS | AI workforce platform in development for small business and federal markets ([phosphor-os.org](https://phosphor-os.org)) |
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [`darpa-lift-challenge`](https://github.com/consigcody94/darpa-lift-challenge)
-![Physics](https://img.shields.io/badge/Physics_Engine-0a0e14?style=flat-square&logoColor=4ade80&color=0a0e14) ![Status](https://img.shields.io/badge/VTOL-Heavy--Lift-d4a017?style=flat-square&labelColor=0a0e14)
-
-High-fidelity physics simulation and flight dynamics modeling for heavy-lift VTOL UAVs targeting extreme 4:1 payload-to-weight ratios under variable atmospheric conditions.
-
-</td>
-<td width="50%" valign="top">
-
-### [`lunarecycle`](https://github.com/consigcody94/lunarecycle)
-![NASA](https://img.shields.io/badge/NASA-LunaRecycle-0a0e14?style=flat-square&logoColor=4ade80&color=0a0e14) ![Challenge](https://img.shields.io/badge/Resource-Recovery-d4a017?style=flat-square&labelColor=0a0e14)
-
-Computational system architecture and material conversion models for the NASA LunaRecycle Challenge, engineering closed-loop solid waste processing on lunar surface missions.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [`bountygrid`](https://github.com/consigcody94/bountygrid)
-![Intelligence](https://img.shields.io/badge/Graph_Engine-0a0e14?style=flat-square&logoColor=4ade80&color=0a0e14) ![Grid](https://img.shields.io/badge/Spatial-Intelligence-4ade80?style=flat-square&labelColor=0a0e14)
-
-Geospatial coordination engine and graph-based entity correlation platform designed for high-stakes fugitive manhunt and tactical intelligence operations.
-
-</td>
-<td width="50%" valign="top">
-
-### [`ai-energy-grid`](https://github.com/consigcody94/ai-energy-grid)
-![Python](https://img.shields.io/badge/Simulation-0a0e14?style=flat-square&logoColor=4ade80&color=0a0e14) ![Grid](https://img.shields.io/badge/Power_Grid-Modeling-d4a017?style=flat-square&labelColor=0a0e14)
-
-Three calibrated energy models evaluating power grid equilibrium, renewable generation intermittency, and dynamic market-clearing algorithms under peak load demand.
-
-</td>
-</tr>
-</table>
+I also designed and built a multi-tenant federal contracting intelligence platform: FastAPI and PostgreSQL backend, React web app, and native iOS and Android clients. It ingests about 70 procurement feeds, scores opportunities with machine learning and runs self-hosted on Proxmox behind a Cloudflare Tunnel.
 
 ---
 
-## 03 Phosphor OS
+## iOS apps
 
-> *Enterprise software ecosystem unified under a single architecture. Founded through [Sentinel Owl Technologies](https://sentinelowl.org).*
+19 apps and games live on the [App Store](https://apps.apple.com/us/developer/cody-churchwell/id1896740316), built with SwiftUI, SpriteKit and StoreKit 2.
 
-Each platform operates as an independent production application with dedicated CI/CD pipelines, modern infrastructure, and cross-platform integrations.
-
-<table>
-<tr>
-<td width="33%" valign="top"><b>OWL</b><br/><sub>Enterprise document intelligence — 3.5M+ pages indexed, cross-referenced entity extraction, and semantic graph search.</sub></td>
-<td width="33%" valign="top"><b>SENTINEL</b><br/><sub>AI-assisted penetration testing, vulnerability discovery, and automated security posture management.</sub></td>
-<td width="33%" valign="top"><b>OPSPULSE</b><br/><sub>Autonomous IT operations command center — real-time monitoring, anomaly alerts, and incident triage.</sub></td>
-</tr>
-<tr>
-<td valign="top"><b>SITEFORGE</b><br/><sub>High-velocity, performant web platforms and automated deployment engines for small enterprises.</sub></td>
-<td valign="top"><b>MOLTENLY</b><br/><sub>Omnichannel content transformation pipeline adapting single source assets into 12 targeted channel formats.</sub></td>
-<td valign="top"><b>SHIELDSYNC</b><br/><sub>Continuous compliance automation engine streamlining SOC 2, HIPAA, and CMMC audit readiness.</sub></td>
-</tr>
-<tr>
-<td valign="top"><b>AGENTBOX</b><br/><sub>Declarative runtime and orchestration platform for deterministic, production-grade AI agent workflows.</sub></td>
-<td valign="top"><b>SMARTVALUE</b><br/><sub>Intelligent edge telemetry and analytics platform for real-time asset evaluation and monitoring.</sub></td>
-<td valign="top"><sub>↳ Unified Protocol<br/>→ <a href="https://phosphor-os.org"><b>phosphor-os.org</b></a></sub></td>
-</tr>
-</table>
+- **Onmind: Private Offline AI**: an assistant that runs entirely on device ([repo](https://github.com/consigcody94/onmind))
+- **StationWX**: weather station data
+- **StudyForge**: smart flashcards
+- **The Lost Moth**: one-thumb arcade game with Game Center leaderboards
+- Utilities including Hexvault, Babelvault, PhotoCloak, ClipWave, Collate and TaxVault
 
 ---
 
-## 04 AI & Agent Infrastructure
+## Tools I use
 
-> *Multi-agent orchestration protocols, Model Context Protocol (MCP) tooling, and neural architecture research.*
-
-| Project | Description | Architecture |
-|:--|:--|:--|
-| **[`sanhedrin`](https://github.com/consigcody94/sanhedrin)** | Decentralized multi-agent consensus and coordination protocol (A2A Protocol) governing multi-LLM deliberations and task execution. | TypeScript / Multi-Agent |
-| **[`mcp-toolkit`](https://github.com/consigcody94/mcp-toolkit)** | Monorepo containing 25+ Model Context Protocol (MCP) servers providing tool execution, file access, and cloud APIs to AI agents. | Node.js / MCP Protocol |
-| **[`pythia-mcp`](https://github.com/consigcody94/pythia-mcp)** | High-throughput MCP server providing semantic context routing and deep query reasoning for LLMs. | Python / FastMCP |
-| **[`wordpress-mcp-modern`](https://github.com/consigcody94/wordpress-mcp-modern)** | Modern, production-grade WordPress MCP server featuring 63 tools, 5 resources, JWT authentication, and Application Passwords. | TypeScript / REST APIs |
-| **[`claude-self-study`](https://github.com/consigcody94/claude-self-study)** | Technical deep-dive into transformer mechanics, attention layers, and emergent model capabilities across 34 structured investigations. | Technical Analysis |
-| **[`battleship-arena`](https://github.com/consigcody94/battleship-arena)** | Real-time 3D simulation pitting autonomous AI models against each other in strategic, probabilistic naval combat. | WebGL / Agent Arena |
+**Platforms:** ServiceNow, ScienceLogic EM7, Microsoft 365 (Entra ID, Intune, Exchange Online, Teams, SharePoint), Proxmox, Linux, Docker
+**Languages:** Python, Swift, CUDA, TypeScript, Rust, Go, C++, Kotlin
+**Security and compliance:** NIST, FISMA, FedRAMP, CMMC, phishing simulation
+**AI:** LLM integration, MCP servers, multi-agent orchestration, PyTorch, Hugging Face
 
 ---
 
-## 05 Computational Research
-
-> *Information theory, combinatorial matrix analysis, and applied cryptanalysis.*
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [`genesis-protocol`](https://github.com/consigcody94/genesis-protocol)
-![Python](https://img.shields.io/badge/Python-0a0e14?style=flat-square&logo=python&logoColor=d4a017) ![Stars](https://img.shields.io/github/stars/consigcody94/genesis-protocol?style=flat-square&color=d4a017&labelColor=0a0e14)
-
-Information-theoretic Base-22 transcoding of the Masoretic Text yielding a **742 KB binary** at **7.4995 bits/byte entropy**. Includes a RISC-V disassembler, emulator, and [live visualization dashboard](https://consigcody94.github.io/genesis-protocol/).
-
-</td>
-<td width="50%" valign="top">
-
-### [`star-gauge`](https://github.com/consigcody94/star-gauge)
-![HTML](https://img.shields.io/badge/HTML-0a0e14?style=flat-square&logo=html5&logoColor=d4a017) ![Stars](https://img.shields.io/github/stars/consigcody94/star-gauge?style=flat-square&color=d4a017&labelColor=0a0e14)
-
-Combinatorial graph search and translation suite for Su Hui's 4th-century 841-character palindrome poem (*Xuanji Tu*). Discovered and cataloged **7,958+ embedded structural poems**.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [`Kangaroo`](https://github.com/consigcody94/Kangaroo)
-![C++](https://img.shields.io/badge/C++-0a0e14?style=flat-square&logoColor=4ade80&color=0a0e14) ![Cryptanalysis](https://img.shields.io/badge/Cryptanalysis-secp256k1-d4a017?style=flat-square&labelColor=0a0e14)
-
-Accelerated implementation of Pollard’s Kangaroo algorithm targeting discrete logarithm problems on the `secp256k1` elliptic curve, integrating Pollard 2025 optimizations and spectral mixing.
-
-</td>
-<td width="50%" valign="top">
-
-### [`beale-cipher-analysis`](https://github.com/consigcody94/beale-cipher-analysis)
-![Analysis](https://img.shields.io/badge/Cryptanalysis-NLP-d4a017?style=flat-square&labelColor=0a0e14)
-
-GPU-accelerated cryptanalytic framework testing 41 reference texts (1.5M+ words) against the historic Beale Ciphers, presenting statistical evidence of algorithmic unsolvability on Ciphers 1 & 3.
-
-</td>
-</tr>
-</table>
-
-<sub>**Also** &nbsp;›&nbsp; [**quaternion-algebra**](https://github.com/consigcody94/quaternion-algebra) compositional algebraic structures and spatial computing &nbsp;·&nbsp; [**glv-kangaroo-paper**](https://github.com/consigcody94/glv-kangaroo-paper) cycle-free walks on Gallant-Lambert-Vanstone (GLV) equivalence classes</sub>
-
----
-
-## 06 Production Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cuda,cpp,rust,python,pytorch,bash&perline=6&theme=dark" alt="CUDA, C++, Rust, Python, PyTorch, Bash"/>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=linux,docker,postgres,ts,fastapi,git&perline=6&theme=dark" alt="Linux, Docker, PostgreSQL, TypeScript, FastAPI, Git"/>
-
-</div>
-
----
-
-## 07 Telemetry
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=consigcody94&show_icons=true&hide_border=true&count_private=true&bg_color=0a0e14&title_color=d4a017&icon_color=4ade80&text_color=c0c8d4&ring_color=d4a017" alt="GitHub stats"/>
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=consigcody94&layout=compact&hide_border=true&langs_count=8&bg_color=0a0e14&title_color=d4a017&text_color=c0c8d4" alt="Top languages"/>
-
-<br/><br/>
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=consigcody94&background=0a0e14&border=d4a017&ring=d4a017&fire=d4a017&currStreakLabel=d4a017&sideLabels=c0c8d4&dates=6e7681&border_radius=15&currStreakNum=4ade80&sideNums=4ade80" alt="Streak"/>
-
-</div>
-
----
-
-<div align="center">
-
-<br/>
-
-**Sentinel Owl Technologies** · **Phosphor OS**  
-<sub>Precision Systems Architecture · High-Performance Computing · Verifiable Empirical Results</sub>
-
-<br/>
-
-[![Website](https://img.shields.io/badge/Sentinel_Owl-sentinelowl.org-0a0e14?style=for-the-badge&logo=firefox&logoColor=d4a017)](https://sentinelowl.org)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cody_Churchwell-0a0e14?style=for-the-badge&logo=linkedin&logoColor=d4a017)](https://www.linkedin.com/in/cody-churchwell-69570522a)&nbsp;
-[![Email](https://img.shields.io/badge/Email-cto@sentinelowl.org-0a0e14?style=for-the-badge&logo=gmail&logoColor=d4a017)](mailto:cto@sentinelowl.org)
-
-<br/>
-
-</div>
+<sub>Open to remote roles in systems administration, IT engineering and forward deployed engineering. Reach me on [LinkedIn](https://www.linkedin.com/in/cody-churchwell-69570522a).</sub>
